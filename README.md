@@ -1,4 +1,4 @@
-- 👋 Hi, I’m Vincent-Z-YU
+- 👋 Hi, I’m VincentZEY
 - 👀 I’m interested in Python and Rust
 - 🌱 I’m currently learning Python and Rust
 - 💞️ I’m looking to collaborate on GitHub and Wechat
@@ -7,6 +7,6 @@
 - ⚡ Fun fact: Not yet
 
 <!---
-Vincent-Z-YU/Vincent-Z-YU is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+VincentZEY/VincentZEY is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
